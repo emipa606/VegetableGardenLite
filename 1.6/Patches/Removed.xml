@@ -18,8 +18,25 @@
   <Operation Class="PatchOperationRemove">
     <xpath>Defs/ThingDef[defName = "VG_IronWoodLog" or defName = "Bamboo" or defName = "Dryad_IronWoodmaker" or defName = "Dryad_Bamboomaker"]</xpath>
   </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/ThingDef[(defName="Bow_Short" or defName="Bow_Recurve" or defName="Bow_Great") and stuffCategories/li="Woody" and not(relicChance)]</xpath>
+    <value>
+      <relicChance>0</relicChance>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/ThingDef[(defName="Bow_Short" or defName="Bow_Recurve" or defName="Bow_Great") and stuffCategories/li="Woody"]/relicChance</xpath>
+    <value>
+      <relicChance>0</relicChance>
+    </value>
+  </Operation>
   <Operation Class="PatchOperationRemove" MayRequire="Ludeon.RimWorld.Ideology">
     <xpath>Defs/PawnKindDef[defName = "Dryad_IronWoodmaker" or defName = "Dryad_Bamboomaker"]</xpath>
+  </Operation>
+  <Operation Class="PatchOperationRemove" MayRequire="Ludeon.RimWorld.Ideology">
+    <xpath>Defs/ThingDef[defName = "PlantPot_BambooBonsai" or defName = "Plant_BambooBonsai"]</xpath>
   </Operation>
   <Operation Class="PatchOperationRemove">
     <xpath>Defs/TraderKindDef/stockGenerators/li[thingDef="VG_IronWoodLog"]</xpath>
@@ -38,6 +55,9 @@
   </Operation>
   <Operation Class="PatchOperationRemove">
     <xpath>Defs/ThingDef/comps/li/offsets/li/defs/li[text()="VG_Campfire" or text()="VG_TorchLamp"]</xpath>
+  </Operation>
+  <Operation Class="PatchOperationRemove">
+    <xpath>Defs/*//li[text()="VG_Campfire"]</xpath>
   </Operation>
   <Operation Class="PatchOperationRemove">
     <xpath>Defs/BiomeDef/wildPlants/PlantTreeIronwood</xpath>

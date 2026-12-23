@@ -1,13 +1,13 @@
 # [Vegetable Garden Lite (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2427695567)
 
-![Image](https://i.imgur.com/buuPQel.png)
+![Image](https://img.litet.net/logos/Info.png)
 
 Update of Owlchemists mod
 https://steamcommunity.com/sharedfiles/filedetails/?id=1698026875
 
-![Image](https://i.imgur.com/pufA0kM.png)
+![Image](https://img.litet.net/logos/Notice.png)
 	
-![Image](https://i.imgur.com/Z4GOv8H.png)
+![Image](https://img.litet.net/logos/OriginalDescription.png)
 
 The goal of this fan-made mod is to tighten the scope of the [Vegetable Garden](https://steamcommunity.com/workshop/filedetails/?id=1185265132) mod. It removes some content to emphasize just the farming side of things, and dialing back anything to with cooking or lumber. It also tweaks the balance to try and prevent and deviation from vanilla difficulty curves.
 
@@ -44,13 +44,13 @@ The goal of this fan-made mod is to tighten the scope of the [Vegetable Garden](
 
 
 
-![Image](https://i.imgur.com/PwoNOj4.png)
+![Image](https://img.litet.net/logos/ReportingIssues.png)
 
 
 
 -  See if the the error persists if you just have this mod and its requirements active.
 -  If not, try adding your other mods until it happens again.
--  Post your error-log using [HugsLib](https://steamcommunity.com/workshop/filedetails/?id=818773962) or the standalone [Uploader](https://steamcommunity.com/sharedfiles/filedetails/?id=2873415404) and command Ctrl+F12
+-  Always post your log using the [Log Uploader](https://steamcommunity.com/sharedfiles/filedetails/?id=2873415404)
 -  For best support, please use the Discord-channel for error-reporting.
 -  Do not report errors by making a discussion-thread, I get no notification of that.
 -  If you have the solution for a problem, please post it to the GitHub repository.
@@ -58,4 +58,4 @@ The goal of this fan-made mod is to tighten the scope of the [Vegetable Garden](
 
  
 
-[![Image](https://img.shields.io/github/v/release/emipa606/VegetableGardenLite?label=latest%20version&style=plastic&color=9f1111&labelColor=black)](https://steamcommunity.com/sharedfiles/filedetails/changelog/2427695567) | tags:  balance
+[![Image](https://img.shields.io/github/v/release/emipa606/VegetableGardenLite?label=latest%20version&style=plastic&color=9f1111&labelColor=black)](https://steamcommunity.com/sharedfiles/filedetails/changelog/2427695567) | balance
